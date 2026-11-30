@@ -1,0 +1,5 @@
+﻿__pycache__/
+*.pyc
+.git/
+johnny_uploads/
+johnny_history.json
